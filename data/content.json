@@ -1,0 +1,17 @@
+{
+  "site": {
+    "name": "Yellwo River CLAN",
+    "tagline": "Yellwo River CLAN 选手数据中枢",
+    "description": "追踪 CS2 选手评分、火力与稳定性数据。一个简洁的选手数据库。",
+    "announcement": "2026 赛季数据已更新",
+    "footerNote": "本站为演示项目：选手与数据均为示例内容",
+    "accentColor": "#52e2ff",
+    "socials": {
+      "x": "",
+      "youtube": "",
+      "discord": ""
+    }
+  },
+  "players": [],
+  "news": []
+}
