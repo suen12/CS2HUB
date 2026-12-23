@@ -12,7 +12,28 @@
       "discord": ""
     }
   },
-  "players": [],
+  "players": [{
+      "id": "zuotengxi",
+      "nickname": "佐藤希",
+      "realName": "",
+      "countryCode": "",
+      "country": "",
+      "role": "",
+      "rating": 1.23,
+      "kd": 1.2,
+      "adr": 88,
+      "hs": 54.2,
+      "maps": 22,
+      "photo": "",
+      "bio": "",
+      "achievements": [],
+      "weRating": 9.5,
+      "winRate": 55,
+      "rws": 10.49,
+      "rankTier": "B",
+      "rankPoints": 1594,
+      "level": 8
+    }],
   "news": [ {
     "id": "news-001",
     "title": "CS2 黄河战舰最新动态",
